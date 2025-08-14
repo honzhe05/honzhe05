@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+你好 我是人 我住在地球
+
+Hello I'm a human i lived in earth.
+
+
+
+
+
+aaaaaaaaaaaa
